@@ -1,4 +1,7 @@
-package com.nikita.worker;
+package test.java.com.nikita;
+
+import com.nikita.worker.StructuralUnit;
+import com.nikita.worker.Worker;
 
 import static org.junit.jupiter.api.Assertions.*;
 

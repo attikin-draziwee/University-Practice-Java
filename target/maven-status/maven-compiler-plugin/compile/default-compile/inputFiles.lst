@@ -1,9 +1,9 @@
 /home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/main/Main.java
-/home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/person/EncapsulationPerson.java
 /home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/person/Person.java
 /home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/StructuralUnit.java
-/home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/StructuralUnitTest.java
 /home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/Worker.java
-/home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/WorkerValidationTest.java
-/home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/profession/PolymorphismTeacher.java
 /home/nikita/Documents/Development/Java/university-practice/Practice/src/com/nikita/worker/profession/Teacher.java
+/home/nikita/Documents/Development/Java/university-practice/Practice/src/test/java/com/nikita/EncapsulationPerson.java
+/home/nikita/Documents/Development/Java/university-practice/Practice/src/test/java/com/nikita/PolymorphismTeacher.java
+/home/nikita/Documents/Development/Java/university-practice/Practice/src/test/java/com/nikita/StructuralUnitTest.java
+/home/nikita/Documents/Development/Java/university-practice/Practice/src/test/java/com/nikita/WorkerValidationTest.java

@@ -1,5 +1,6 @@
-package com.nikita.person;
+package test.java.com.nikita;
 
+import com.nikita.person.Person;
 import com.nikita.worker.Worker;
 
 import static org.junit.jupiter.api.Assertions.*;

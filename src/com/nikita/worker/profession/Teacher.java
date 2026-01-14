@@ -18,8 +18,8 @@ public class Teacher extends Worker {
      */
     String subject;
 
-    public Teacher(String fullName, StructuralUnit unit, String position, double salary, String employmentYear, String departmentName, String subject) {
-        super(fullName, unit, position, salary, employmentYear);
+    public Teacher(String fullName, double salary, String employmentYear, String departmentName, String subject) {
+        super(fullName, StructuralUnit.DEPARTMENT, "Teacher", salary, employmentYear);
         this.setDepartmentName(departmentName);
         this.setSubject(subject);
     }

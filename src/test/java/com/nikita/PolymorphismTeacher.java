@@ -1,7 +1,8 @@
-package com.nikita.worker.profession;
+package test.java.com.nikita;
 
 import com.nikita.worker.StructuralUnit;
 import com.nikita.worker.Worker;
+import com.nikita.worker.profession.Teacher;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -13,8 +14,6 @@ class PolymorphismTeacher {
     void teacherIsAWorker_polymorphismInReference() {
         Worker w = new Teacher(
                 "Петров Петр Петрович",
-                StructuralUnit.FACULTY,
-                "Преподаватель",
                 90000,
                 "2016",
                 "Кафедра ИТ",
@@ -29,8 +28,6 @@ class PolymorphismTeacher {
     void teacherValidation_ownFields() {
         Teacher t = new Teacher(
                 "Петров Петр Петрович",
-                StructuralUnit.FACULTY,
-                "Преподаватель",
                 90000,
                 "2016",
                 "Кафедра ИТ",
@@ -44,7 +41,7 @@ class PolymorphismTeacher {
     @org.junit.jupiter.api.Test
     void polymorphismInCollections() {
         java.util.List<Worker> staff = java.util.List.of(
-                new Teacher("Петров Петр Петрович", StructuralUnit.FACULTY, "Преподаватель", 90000, "2016", "Кафедра ИТ", "Java"),
+                new Teacher("Петров Петр Петрович", 90000, "2016", "Кафедра ИТ", "Java"),
                 new Worker("Иванов Иван Иванович", StructuralUnit.DEPARTMENT, "Сотрудник", 60000, "2020")
         );
 

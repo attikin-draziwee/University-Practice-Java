@@ -1,4 +1,7 @@
-package com.nikita.worker;
+package test.java.com.nikita;
+
+import com.nikita.worker.StructuralUnit;
+import org.junit.jupiter.api.Assertions;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -6,7 +9,7 @@ class StructuralUnitTest {
 
     @org.junit.jupiter.api.Test
     void parsesRussianValues() {
-        assertEquals(StructuralUnit.RECTORATE, StructuralUnit.fromString("ректорат"));
+        Assertions.assertEquals(StructuralUnit.RECTORATE, StructuralUnit.fromString("ректорат"));
         assertEquals(StructuralUnit.FACULTY, StructuralUnit.fromString("ФАКУЛЬТЕТ"));
         assertEquals(StructuralUnit.DEPARTMENT, StructuralUnit.fromString("департамент"));
         assertEquals(StructuralUnit.FILIAL, StructuralUnit.fromString("филиал"));
